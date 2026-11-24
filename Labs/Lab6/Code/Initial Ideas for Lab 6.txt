@@ -1,0 +1,37 @@
+Initial Ideas for Lab 6
+State Machine for control of the position 6 states
+2 PID Controller Angle Position Loops one for each servo 
+4 Complete PID Controllers
+Stiffen one servo and find the midpoint voltage of the plate
+Find the servo PWM voltages for angle stability
+
+Xlen=10.5 inches (26.67 cm)
+Ylen=8.125 inches (20.6375 cm)
+
+x: (1.6 cm to 23.47 cm)
+y: (1.6 cm to  19.0375 cm)
+
+
+xCenter= 13.335 cm
+yCenter= 10.31875 cm
+
+Local 4:O.ch00.Data = x (middle -> 2.5V)
+left side = 5 volts 
+right side = 0 volts
+
+Local 4:O.ch01.Data = y (middle -> 3.175V)
+top side = 0 volts 
+bottom side = 5 volts 
+
+Local3:I.Ch00.Data -> x axis
+Local3:I.Ch01.Data -> y axis
+
+x range: (0.002, 4.97)
+y range: (0.003, 4.98)
+
+
+ball diameter = 3.2 cm
+
+
+
+
