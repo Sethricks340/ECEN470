@@ -11,15 +11,14 @@ Ylen=8.125 inches (20.6375 cm)
 x: (1.6 cm to 23.47 cm)
 y: (1.6 cm to  19.0375 cm)
 
-
 xCenter= 13.335 cm
 yCenter= 10.31875 cm
 
-Local 4:O.ch00.Data = x (middle -> 2.5V)
+Local 4:O.ch00.Data = x (middle -> 2.55V)
 left side = 5 volts 
 right side = 0 volts
 
-Local 4:O.ch01.Data = y (middle -> 3.175V)
+Local 4:O.ch01.Data = y (middle -> 3.14V) -> between 3.1 & 3.2
 top side = 0 volts 
 bottom side = 5 volts 
 
@@ -31,6 +30,12 @@ y range: (0.003, 4.98)
 
 
 ball diameter = 3.2 cm
+
+Directions
+Ball up: y=0V
+Ball down: y=5V
+Ball left: x=5V
+Ball right: x=0V
 
 
 
