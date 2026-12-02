@@ -14,6 +14,21 @@ y: (1.6 cm to  19.0375 cm)
 xCenter= 13.335 cm
 yCenter= 10.31875 cm
 
+half y: 10.31875
+quarter y: 5.159
+
+half x: 13.335
+quarter x: 6.6675
+
+
+(cm)
+point 1,6: (13.335, 10.31875)
+point 2: (6.6675, 15.477)
+point 3: (20.0025, 15.477)
+point 4: (20.0025, 5.159)
+point 5: (6.6675, 5.159)
+
+
 Local 4:O.ch00.Data = x (middle -> 2.55V)
 left side = 5 volts 
 right side = 0 volts
